@@ -1,8 +1,8 @@
-# Hi, I'm Ahmed Elsherif
+# Hi, I'm Ahmed Elsherif 👋
 
-### Machine Learning Engineer | Python | Applied AI
+### Software Engineer | Machine Learning & Applied AI | Python
 
-I build practical machine learning and AI systems, from data processing and model development to API deployment.
+I build practical machine learning and AI projects, from data processing and model development to API deployment.
 
 With a background in software engineering, I enjoy turning real-world problems into usable, deployable solutions.
 
@@ -43,18 +43,13 @@ A content-based recommendation system that uses product information to identify 
 
 [API Documentation](https://amazon-fashion-recommender.onrender.com/docs)
 
-### Trading Behaviour Anomaly Detection
-An anomaly detection project exploring unusual trading patterns using unsupervised machine learning.
-
-**Tech:** Python · scikit-learn · Isolation Forest
-
 ---
 
 ## 🛠️ Technical Skills
 
 **Programming & Data:** Python, SQL, Pandas, NumPy
 
-**Machine Learning:** scikit-learn, XGBoost, Feature Engineering, Model Evaluation, Classification, Recommendation Systems, Anomaly Detection
+**Machine Learning:** scikit-learn, XGBoost, Feature Engineering, Model Evaluation, Classification, Recommendation Systems.
 
 **NLP & Generative AI:** spaCy, LangChain, RAG, ChromaDB, Embeddings
 
